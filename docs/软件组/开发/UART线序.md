@@ -2,11 +2,11 @@
 
 ## 大疆 C 板
 
-![UART串口线序](image.png)
+![UART串口线序](c_board_uart.png)
 
 ## 达妙 H7 板
 
-详见管脚标注图：[CtrBoard-H7_V1.0 管脚标注图](CtrBoard-H7_V1.0-管脚标注图240127.pdf)
+![UART串口线序](h7_board.png)
 
 > 接线时注意 TX 接 RX，RX 接 TX，GND 接 GND。
 

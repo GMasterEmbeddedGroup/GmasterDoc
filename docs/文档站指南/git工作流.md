@@ -31,11 +31,11 @@ git remote add upstream git@github.com:GMasterEmbeddedGroup/GmasterDoc.git
 
 ### 4. 创建功能分支
 
-每次修改前，从最新的 `main` 分支创建新分支：
+每次修改前，从最新的 `master` 分支创建新分支：
 
 ```bash
-git checkout main
-git pull upstream main        # 同步上游最新代码
+git checkout master
+git pull upstream master        # 同步上游最新代码
 git checkout -b add-my-doc    # 创建并切换到新分支（分支名建议描述修改内容）
 ```
 
@@ -62,6 +62,6 @@ git push origin add-my-doc
 
 ## 注意事项
 
-- 每次修改前先 `pull upstream main` 同步，避免冲突
+- 每次修改前先 `pull upstream master` 同步，避免冲突
 - 一个 PR 专注于一个主题，不要混入无关修改
 - Commit message 简洁明了地描述做了什么
